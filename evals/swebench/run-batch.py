@@ -37,6 +37,8 @@ from typing import Any, Iterable
 
 from datasets import load_dataset
 
+import utils.transport
+import utils.session
 HIDDEN_AGENT_FIELDS = (
     "patch",
     "test_patch",
